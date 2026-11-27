@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaffein — Yasal Bilgiler & Mağaza Bağlantıları | Legal Center</title>
+  <style>
+    :root {
+      --bg: #0B1120;
+      --surface: #151F32;
+      --border: #26334D;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent: #10B981;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 48px 18px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; text-align: center; }
+    .logo-badge {
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 16px;
+      border-radius: 20px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 30px;
+      color: var(--accent);
+    }
+    h1 { font-size: 28px; font-weight: 800; letter-spacing: 1px; margin-bottom: 6px; }
+    .subtitle { font-size: 14.5px; color: var(--muted); margin-bottom: 32px; }
+    .grid {
+      display: grid;
+      gap: 14px;
+      text-align: left;
+    }
+    .card-link {
+      display: block;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      color: var(--text);
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .card-link:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .card-title { font-size: 17px; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
+    .card-desc { font-size: 14px; color: var(--muted); }
+    footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo-badge">K</div>
+    <h1>KAFFEİN</h1>
+    <p class="subtitle">Uxonix Teknoloji A.Ş. · Yasal Belgeler &amp; Mağaza Uyumluluk Merkezi</p>
+
+    <div class="grid">
+      <a class="card-link" href="./privacy-policy.html">
+        <div class="card-title">Gizlilik Politikası &amp; KVKK Aydınlatma Metni / Privacy Policy</div>
+        <div class="card-desc">Kişisel verilerin korunması, anonim kullanıcı adı ilkesi ve gizlilik hakları.</div>
+      </a>
+      <a class="card-link" href="./terms.html">
+        <div class="card-title">Kullanım Koşulları (EULA) / Terms of Service</div>
+        <div class="card-desc">Sıfır toleranslı topluluk politikası, moderasyon ve içerik kaldırma kuralları.</div>
+      </a>
+      <a class="card-link" href="./delete-account.html">
+        <div class="card-title">Hesap ve Veri Silme / Account &amp; Data Deletion</div>
+        <div class="card-desc">Uygulama içi ve e-posta üzerinden kalıcı hesap silme kılavuzu.</div>
+      </a>
+    </div>
+
+    <footer>
+      <div>© 2026 Uxonix Teknoloji A.Ş.</div>
+      <div style="margin-top: 6px;">
+        <a href="mailto:kvkk@uxonix.co">kvkk@uxonix.co</a> · <a href="mailto:destek@uxonix.co">destek@uxonix.co</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
